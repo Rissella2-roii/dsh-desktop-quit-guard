@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quit guard",
+    "description": "Adds a \"Fully close DeepSeek Harness\" switch to Settings → General. Off (the default): every close of the Desktop window asks whether to minimize to the system tray or quit completely. On: closing only confirms whether to quit completely, so the window never hides silently in the tray. The switch needs the companion patch to the Desktop shell (the installer script in this checkout's tools folder); the row itself only stores the choice."
+  }
+}
